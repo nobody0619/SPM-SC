@@ -19,8 +19,8 @@ English: Single-occupant vehicles have higher fuel use and emissions per passeng
 English: A gene is the basic hereditary unit, a segment of DNA that determines a trait, so X is a gene."
 ,radio,F4 Chp 5,A,B,C,D,A,Picture10.png,"中文：Y由B与b配子结合形成Bb，B显性，所以能卷舌，选A。
 English: Y forms from B and b gametes and is Bb; dominant B gives the ability to roll the tongue, so A."
-,radio,F4 Chp 5,A,B,C,D,B,Picture11.png,"中文：地中海贫血的红细胞常较小，应选A；镰刀形红细胞B属于镰状细胞贫血，现有答案B需核对。
-English: Thalassaemia commonly produces small red blood cells, giving A; sickle-shaped cells, B, belong to sickle-cell anaemia, so existing B needs review."
+,radio,F4 Chp 5,A,B,C,D,A,Picture11.png,"中文：地中海贫血的红血球常比正常红血球小，对应 A。
+English: Thalassaemia often produces red blood cells smaller than normal, as described in A."
 ,radio,F4 Chp 6,A,B,C,D,D,Picture12.png,"中文：钙与维生素D支持骨骼发育，维生素D帮助钙吸收，因此本题选D；身高还受遗传等因素影响。
 English: Calcium and vitamin D support bone development, and vitamin D aids calcium absorption, giving D in this question; height also depends on factors such as inheritance."
 ,radio,F4 Chp 6,A,B,C,D,D,Picture13.png,"中文：X指向关节腔内的滑液，能润滑关节并减少骨端摩擦，因此选D。
@@ -63,18 +63,18 @@ English: Vanadium(V) oxide catalyses the Contact process, accelerating sulfur di
 English: Limestone is mainly calcium carbonate, and carbon dioxide is also inorganic, so both examples in C are correct."
 ,radio,F5 Chp 5,A,B,C,D,C,Picture32.png,"中文：石油各组分沸点不同，可用分馏fractional distillation分离成不同馏分，因此选C。
 English: Petroleum components have different boiling points and are separated into fractions by fractional distillation, giving C."
-,radio,F5 Chp 5,A,B,C,D,D,Picture33.png,"中文：Q括号明确标示肥皂的碳氢尾，它是疏水部分，溶于油脂并帮助除去油污，因此应选A。现有答案D“溶于石灰水”不符合该部分的功能，保留原答案并注明疑点。
-English: Q clearly brackets the hydrocarbon tail of soap. This hydrophobic part dissolves in grease and helps remove oily dirt, giving A. Existing D, dissolving in limewater, does not describe its function; the original answer is retained with this discrepancy noted."
-,radio,F5 Chp 6,A,B,C,D,A,Picture34.png,"中文：熔融溴化铅(II)有可自由移动的离子，是电解质，应选D；乙醇A为分子物质，不能依离子导电，现有答案需核对。
-English: Molten lead(II) bromide has mobile ions and is an electrolyte, giving D; ethanol, A, is molecular and does not conduct through such ions, so the existing key needs review."
-,radio,F5 Chp 6,A,B,C,D,C,Picture35.png,"中文：Y是负极并把电子供给铁，所以必须比铁活泼；所列锌A符合，银C比铁不活泼。现有答案C与电子方向不符。
-English: Y is the negative terminal supplying electrons to iron and must be more reactive; zinc, A, fits, whereas silver, C, is less reactive than iron. Existing C conflicts with the electron direction."
+,radio,F5 Chp 5,A,B,C,D,A,Picture33.png,"中文：Q 标出肥皂分子的疏水碳氢尾部。它与油脂混合，有助把油污从表面移除。
+English: Q labels the hydrophobic hydrocarbon tail of the soap molecule. It interacts with grease and helps remove it from the surface."
+,radio,F5 Chp 6,A,B,C,D,D,Picture34.png,"中文：熔融溴化铅(II)中有能自由移动的离子，因此可以导电。
+English: Molten lead(II) bromide conducts electricity because its ions can move freely."
+,radio,F5 Chp 6,A,B,C,D,A,Picture35.png,"中文：Y 是供出电子的负极，活泼性高于铁。列出的金属中，锌符合。
+English: Y releases electrons at the negative electrode and is more reactive than iron. Zinc fits among the listed metals."
 ,radio,F5 Chp 7,A,B,C,D,C,Picture36.png,"中文：焦距15 cm，物距25 cm在f与2f=30 cm之间，凸透镜产生实、倒立、放大的像，因此选C。
 English: The focal length is 15 cm and object distance 25 cm lies between f and 2f = 30 cm, producing a real, inverted, magnified image, giving C."
 ,radio,F5 Chp 7,A,B,C,D,C,Picture37.png,"中文：较短焦距镜头提供较宽视角，可拍摄较大范围，因此选C。
 English: A shorter-focal-length lens provides a wider field of view and captures a larger scene, giving C."
-,radio,F5 Chp 8,A,B,C,D,B,Picture38.png,"中文：帕斯卡原理150÷15=F÷35，得F=350 N，应选C。现有B250 N与题设面积和作用力不符。
-English: Pascal's principle gives 150/15 = F/35, so F = 350 N, answer C. Existing B, 250 N, disagrees with the stated areas and force."
+,radio,F5 Chp 8,A,B,C,D,C,Picture38.png,"中文：按帕斯卡原理，两侧压强相等。输出力 = 150 ÷ 15 × 35 = 350 N。
+English: By Pascal’s principle, the pressures are equal. The output force is 150 ÷ 15 × 35 = 350 N."
 ,radio,F5 Chp 9,A,B,C,D,B,Picture39.png,"中文：X指向长椭圆形的红色虚线轨道，本题将其标示为高地球轨道HEO，因此选B。
 English: X points to the elongated red dashed orbit, identified in this question as high Earth orbit, HEO, giving B."
 ,radio,F5 Chp 9,A,B,C,D,B,Picture40.png,"中文：GPS提供位置和时间资料，可在各种天气下使用，因此选B；天气资料不是GPS本身定位功能。

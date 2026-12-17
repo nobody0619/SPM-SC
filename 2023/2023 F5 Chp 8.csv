@@ -13,16 +13,16 @@ F5 Chp 8,radio,MaahadJohor2023_Q37,A,B,C,D,B,Maahad Johor 2023/Picture37.png,"�
 English: Equal pressure gives F/0.01 = 1,000/1, so F = 10 N."
 F5 Chp 8,radio,MaahadJohor2023_Q38,A,B,C,D,D,Maahad Johor 2023/Picture38.png,"中文：2 号管水位最低表示当地压强最低；狭窄处流速最高，因此选 D。
 English: The lowest water level at tube 2 means lowest pressure, caused by the highest fluid speed in the narrow section."
-F5 Chp 8,radio,NegeriSembilan2023_Q38,A,B,C,D,B,Negeri Sembilan 2023/Picture38.png,"中文：答案B给出X水位K、Z水位L，表示X压力高于Z。注意图中X和Z管径相近；理想无损模型会给出相近压力，这份题目的答案须理解为包含沿流动方向的压力损失。
-English: Answer B gives level K at X and L at Z, indicating higher pressure at X. Their diameters appear similar, so an ideal loss-free model would predict similar pressures; the supplied answer requires pressure loss along the flow to be considered."
+F5 Chp 8,radio,NegeriSembilan2023_Q38,A,B,C,D,B,Negeri Sembilan 2023/Picture38.png,"中文：按本题的判分设定，X 对应 K，Z 对应 L，X 的液柱较高，表示压力较大。图中两处管径相近，这一配对可理解为考虑沿流动方向的压力损失。
+English: In the marked pairing, X corresponds to K and Z to L. The higher liquid column at X indicates higher pressure. Given the similar widths in the diagram, the pairing can be read as allowing for pressure loss along the flow."
 F5 Chp 8,radio,PahangTrial2023_Q38,A,B,C,D,A,Pahang Trial 2023/Picture38.png,"中文：翼上方Q气流较快、压力较低；下方S气流较慢、压力较高，产生向上的升力，因此选A。
 English: Air flows faster at Q above the wing, giving lower pressure; pressure is higher at S below, producing upward lift, so A."
 F5 Chp 8,radio,Perlis2023_Q38,A,B,C,D,A,Perlis 2023/Picture38.png,"中文：Q处管道较窄，水流速度较高；按伯努利原理压力较低，所以竖管水位最低。
 English: The pipe is narrower at Q, so water flows faster; Bernoulli's principle gives lower pressure and therefore the lowest vertical water level."
 F5 Chp 8,radio,Selangor2023_Q38,A,B,C,D,C,Selangor 2023/Picture38.png,"中文：按帕斯卡原理50÷5=F÷10，所以输出力F=100 N，选C。
 English: By Pascal's principle, 50/5 = F/10, so output force F = 100 N, giving C."
-F5 Chp 8,radio,SelangorSet22023_Q38,A,B,C,D,B,Selangor Set 2 2023/Picture38.png,"中文：帕斯卡原理150÷15=F÷35，得F=350 N，应选C。现有B250 N与题设面积和作用力不符。
-English: Pascal's principle gives 150/15 = F/35, so F = 350 N, answer C. Existing B, 250 N, disagrees with the stated areas and force."
+F5 Chp 8,radio,SelangorSet22023_Q38,A,B,C,D,C,Selangor Set 2 2023/Picture38.png,"中文：按帕斯卡原理，两侧压强相等。输出力 = 150 ÷ 15 × 35 = 350 N。
+English: By Pascal’s principle, the pressures are equal. The output force is 150 ÷ 15 × 35 = 350 N."
 F5 Chp 8,radio,TerengganuMPP32023_Q37,A,B,C,D,A,Terengganu MPP3 2023/Picture37.png,"中文：牙科椅液压升降利用帕斯卡原理，密闭液体把施加压力传到大活塞以抬升椅子。
 English: A dental chair's hydraulic lift uses Pascal's principle, transmitting pressure through confined liquid to a larger piston to raise the chair."
 F5 Chp 8,radio,TerengganuMPP32023_Q38,A,B,C,D,C,Terengganu MPP3 2023/Picture38.png,"中文：输入压力=60÷2=30 N/cm²，输出力=30×40=1200 N，因此选C。

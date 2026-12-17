@@ -15,8 +15,8 @@ F5 Chp 6,radio,PahangTrial2023_Q34,A,B,C,D,A,Pahang Trial 2023/Picture34.png,"�
 English: An electrolytic cell uses an external electrical supply to drive a chemical reaction, so electrical energy becomes chemical energy."
 F5 Chp 6,radio,Selangor2023_Q34,A,B,C,D,C,Selangor 2023/Picture34.png,"中文：电解槽中接电源正极的P为阳极，接负极的Q为阴极，所以选C。
 English: In an electrolytic cell, P connected to the positive supply is the anode and Q connected to the negative supply is the cathode, giving C."
-F5 Chp 6,radio,SelangorSet22023_Q34,A,B,C,D,A,Selangor Set 2 2023/Picture34.png,"中文：熔融溴化铅(II)有可自由移动的离子，是电解质，应选D；乙醇A为分子物质，不能依离子导电，现有答案需核对。
-English: Molten lead(II) bromide has mobile ions and is an electrolyte, giving D; ethanol, A, is molecular and does not conduct through such ions, so the existing key needs review."
+F5 Chp 6,radio,SelangorSet22023_Q34,A,B,C,D,D,Selangor Set 2 2023/Picture34.png,"中文：熔融溴化铅(II)中有能自由移动的离子，因此可以导电。
+English: Molten lead(II) bromide conducts electricity because its ions can move freely."
 F5 Chp 6,radio,TerengganuMPP32023_Q33,A,B,C,D,B,Terengganu MPP3 2023/Picture33.png,"中文：铁勺作阴极，铜片作阳极，铜离子在铁勺表面接受电子沉积铜，是金属电镀。
 English: The iron spoon is the cathode and copper plate the anode; copper ions gain electrons and coat the spoon, which is electroplating."
 F5 Chp 6,radio,TerengganuMPP32023_Q34,A,B,C,D,B,Terengganu MPP3 2023/Picture34.png,"中文：蒸馏水可移动离子极少，导电能力很弱，不能像盐水或果汁提供有效电解质，因此选B。
@@ -29,8 +29,8 @@ F5 Chp 6,radio,PahangTrial2023_Q35,A,B,C,D,D,Pahang Trial 2023/Picture35.png,"�
 English: Copper is deposited on Y, showing that electrons are received there; more reactive X loses electrons, which flow externally from X to Y, giving D."
 F5 Chp 6,radio,Melaka2023_Q35,A,B,C,D,D,Melaka 2023/Picture35.png,"中文：氯化钠溶液含自由移动的钠离子和氯离子，可作为电解质导电。
 English: Sodium chloride solution contains mobile sodium and chloride ions that conduct electricity."
-F5 Chp 6,radio,Melaka2023_Q36,A,B,C,D,C,Melaka 2023/Picture36.png,"中文：镁与铜在电化学序列相距最远，产生较大电势差，预期偏转最大，应为 D。原答案 C 的铅与题意不符。
-English: Magnesium and copper are furthest apart in the electrochemical series and give the greatest potential difference, so D is expected; original key C, lead, conflicts."
+F5 Chp 6,radio,Melaka2023_Q36,A,B,C,D,D,Melaka 2023/Picture36.png,"中文：在给出的金属中，镁与铜在电化学序列中的距离最大，预期产生最大的电势差和偏转。
+English: Of the listed metals, magnesium is farthest from copper in the electrochemical series and is expected to produce the largest potential difference and deflection."
 F5 Chp 6,radio,Perak2023_Q35,A,B,C,D,B,Perak 2023/Picture35.png,"中文：硫酸根SO₄²⁻带负电，是硫酸铜溶液中的阴离子；Cu²⁺和H⁺带正电，是阳离子。
 English: The sulfate ion, SO₄²⁻, is negatively charged and is an anion in copper sulfate solution; Cu²⁺ and H⁺ are cations."
 F5 Chp 6,radio,Perak2023_Q36,A,B,C,D,D,Perak 2023/Picture36.png,"中文：固定镁电极时，银与镁在电化学序列距离最大，因此用银替代锌可得到最高电压。
@@ -41,14 +41,14 @@ F5 Chp 6,radio,Perlis2023_Q36,A,B,C,D,D,Perlis 2023/Picture36.png,"中文：镁�
 English: Magnesium and copper have the greatest separation in the electrochemical series among the listed pairs, giving the largest potential difference and D."
 F5 Chp 6,radio,PutrajayaSet12023_Q36,A,B,C,D,C,Putrajaya Set 1 2023/Picture36.png,"中文：化学电池利用自发化学反应产生电流，把化学能转变为电能，因此选C。
 English: A chemical cell uses a spontaneous chemical reaction to produce current, converting chemical energy into electrical energy, giving C."
-F5 Chp 6,radio,PutrajayaSet22023_Q36,A,B,C,D,B,Putrajaya Set 2 2023/Picture36.png,"中文：阳离子cation是带正电的离子，原子失去电子后形成，所以应选A。现有答案B写负离子，实际上是anion，暂保留并注明疑点。
-English: A cation is a positively charged ion formed by electron loss, so A is correct. Existing B says negative ion, which defines an anion, and is retained with this discrepancy noted."
-F5 Chp 6,radio,SarawakSubisMiri2023_Q36,A,B,C,D,B,Sarawak Subis Miri 2023/Picture36.png,"中文：Y在负极产生，为氢气；可用点燃木条检验，产生爆鸣声，应选C。现有B石灰水用于检验二氧化碳。
-English: Y is produced at the negative electrode and is hydrogen; a lighted splint gives a squeaky pop, so C. Existing B, limewater, tests carbon dioxide."
+F5 Chp 6,radio,PutrajayaSet22023_Q36,A,B,C,D,A,Putrajaya Set 2 2023/Picture36.png,"中文：阳离子是带正电的离子，例如原子失去电子后形成的离子。
+English: A cation is a positively charged ion, for example one formed when an atom loses electrons."
+F5 Chp 6,radio,SarawakSubisMiri2023_Q36,A,B,C,D,C,Sarawak Subis Miri 2023/Picture36.png,"中文：稀盐酸电解时，负极产生氢气。用点燃的木条检验，会听到爆鸣声。
+English: Hydrogen forms at the negative electrode during the electrolysis of dilute hydrochloric acid. It gives a squeaky pop with a lit splint."
 F5 Chp 6,radio,Selangor2023_Q35,A,B,C,D,C,Selangor 2023/Picture35.png,"中文：锌在负极失去电子，X接受电子为正极，所列比锌不活泼的铜符合条件，因此选C。
 English: Zinc loses electrons at the negative terminal; X receives electrons at the positive terminal, so copper, less reactive than zinc, is C."
-F5 Chp 6,radio,SelangorSet22023_Q35,A,B,C,D,C,Selangor Set 2 2023/Picture35.png,"中文：Y是负极并把电子供给铁，所以必须比铁活泼；所列锌A符合，银C比铁不活泼。现有答案C与电子方向不符。
-English: Y is the negative terminal supplying electrons to iron and must be more reactive; zinc, A, fits, whereas silver, C, is less reactive than iron. Existing C conflicts with the electron direction."
+F5 Chp 6,radio,SelangorSet22023_Q35,A,B,C,D,A,Selangor Set 2 2023/Picture35.png,"中文：Y 是供出电子的负极，活泼性高于铁。列出的金属中，锌符合。
+English: Y releases electrons at the negative electrode and is more reactive than iron. Zinc fits among the listed metals."
 F5 Chp 6,radio,SBP2023_Q35,A,B,C,D,A,SBP 2023/Picture35.png,"中文：熔融溴化铅(II)含Pb²⁺阳离子和Br⁻阴离子，因此选A。
 English: Molten lead(II) bromide contains Pb²⁺ cations and Br⁻ anions, giving A."
 F5 Chp 6,radio,SBP2023_Q36,A,B,C,D,C,SBP 2023/Picture36.png,"中文：镁较活泼，在负极失去电子变为Mg²⁺进入溶液，所以镁片逐渐溶解，选C。

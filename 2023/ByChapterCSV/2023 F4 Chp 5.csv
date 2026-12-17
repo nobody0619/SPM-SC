@@ -21,8 +21,8 @@ F4 Chp 5,radio,Melaka2023_Q07,A,B,C,D,B,Melaka 2023/Picture7.png,"中文：花�
 English: Pollen mother cells in the anther undergo meiosis to form haploid cells."
 F4 Chp 5,radio,Melaka2023_Q08,A,B,C,D,A,Melaka 2023/Picture8.png,"中文：Bb × bb 产生一半 Bb 可卷舌、一半 bb 不可卷舌，比例 1:1。
 English: Bb × bb produces equal numbers of tongue-rolling Bb and non-rolling bb offspring, giving 1:1."
-F4 Chp 5,radio,Perlis2023_Q08,A,B,C,D,A,Perlis 2023/Picture8.png,"中文：交叉互换产生新的基因组合，增加同一物种个体之间的变异。答案A的“antara spesies”措辞不准确，应理解为物种内个体之间。
-English: Crossing over creates new gene combinations and variation among individuals of the same species. Answer A's wording “among species” is inaccurate; it should mean within a species."
+F4 Chp 5,radio,Perlis2023_Q08,A,B,C,D,A,Perlis 2023/Picture8.png,"中文：减数分裂时的交叉互换会产生新的基因组合，增加同一物种个体之间的遗传变异。A 的措辞应按物种内的变异理解。
+English: Crossing over during meiosis creates new combinations of genes and increases genetic variation among individuals within a species. Read option A as referring to variation within a species."
 F4 Chp 5,radio,SarawakSubisMiri2023_Q07,A,B,C,D,C,Sarawak Subis Miri 2023/Picture7.png,"中文：基因工程可使细菌生产胰岛素和酶，是医疗益处；题目把误用所致的遗传风险列为弊端，答案C依此配对。
 English: Genetic engineering can make bacteria produce insulin and enzymes, a medical benefit; this question pairs it with genetic risks from misuse as the stated disadvantage, giving C."
 F4 Chp 5,radio,TerengganuMPP32023_Q07,A,B,C,D,A,Terengganu MPP3 2023/Picture7.png,"中文：性别属于有明确类别的不连续变异；身高、体重及肤色在课本分类属于连续变异。
@@ -35,8 +35,8 @@ F4 Chp 5,radio,PahangTrial2023_Q09,A,B,C,D,D,Pahang Trial 2023/Picture9.png,"中
 English: The sex chromosomes are XXY, meaning a male has an extra X chromosome; this is Klinefelter syndrome."
 F4 Chp 5,radio,PahangTrial2023_Q10,A,B,C,D,A,Pahang Trial 2023/Picture10.png,"中文：基因工程可把抗病基因引入作物，提高抗病能力并减少作物损失，是明确的益处。
 English: Genetic engineering can introduce disease-resistance genes into crops, improving resistance and reducing crop losses, a clear benefit."
-F4 Chp 5,radio,Melaka2023_Q09,A,B,C,D,C,Melaka 2023/Picture9.png,"中文：抗药性基因若扩散至不希望存活的生物，可形成抗药性问题，因此是潜在弊端。
-English: Spread of resistance genes to unwanted organisms can create resistance problems, a potential disadvantage."
+F4 Chp 5,radio,Melaka2023_Q09,A,B,C,D,C,Melaka 2023/Picture9.png,"中文：本题把某些生物产生高度抗药性视为潜在弊端，因为这会增加害虫防治的难度。
+English: The question treats the emergence of highly pesticide-resistant organisms as a potential drawback because pest control can become more difficult."
 F4 Chp 5,radio,Perak2023_Q09,A,B,C,D,A,Perak 2023/Picture9.png,"中文：Pp×Pp产生PP、Pp、Pp、pp，只有pp为白花，所以概率1/4=25%。
 English: Pp × Pp gives PP, Pp, Pp and pp; only pp produces white flowers, so the probability is 1/4 = 25%."
 F4 Chp 5,radio,Perak2023_Q10,A,B,C,D,D,Perak 2023/Picture10.png,"中文：依答案D，GMO是通过改变遗传物质而获得新性状的生物，可引入其他物种的基因；重组DNA技术是实现这种基因组合的方法。
@@ -69,7 +69,7 @@ F4 Chp 5,radio,Perlis2023_Q11,A,B,C,D,B,Perlis 2023/Picture11.png,"中文：连�
 English: Continuous variation forms a continuous histogram and is influenced by environmental factors such as nutrition as well as inheritance, giving B."
 F4 Chp 5,radio,Selangor2023_Q11,A,B,C,D,A,Selangor 2023/Picture11.png,"中文：血友病影响凝血过程，受伤后血液不容易凝固，是选项A描述的症状。
 English: Haemophilia impairs blood clotting, so blood does not clot readily after injury, matching A."
-F4 Chp 5,radio,SelangorSet22023_Q11,A,B,C,D,B,Selangor Set 2 2023/Picture11.png,"中文：地中海贫血的红细胞常较小，应选A；镰刀形红细胞B属于镰状细胞贫血，现有答案B需核对。
-English: Thalassaemia commonly produces small red blood cells, giving A; sickle-shaped cells, B, belong to sickle-cell anaemia, so existing B needs review."
+F4 Chp 5,radio,SelangorSet22023_Q11,A,B,C,D,A,Selangor Set 2 2023/Picture11.png,"中文：地中海贫血的红血球常比正常红血球小，对应 A。
+English: Thalassaemia often produces red blood cells smaller than normal, as described in A."
 F4 Chp 5,radio,SBP2023_Q12,A,B,C,D,D,SBP 2023/Picture12.png,"中文：指纹类型属于不连续变异，有不同类别而没有连续中间等级，因此选D。
 English: Fingerprint patterns are discontinuous variation, forming distinct categories without a continuous range of intermediate values, giving D."

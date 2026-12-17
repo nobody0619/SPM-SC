@@ -7,8 +7,8 @@ F4 Chp 11,radio,Selangor2023_Q18,A,B,C,D,B,Selangor 2023/Picture18.png,"中文�
 English: JK is horizontal at 100 m, so displacement is constant and slope zero; velocity is 0 m/s, giving B."
 F4 Chp 11,radio,SelangorSet22023_Q18,A,B,C,D,D,Selangor Set 2 2023/Picture18.png,"中文：返程从K的7分钟、100 m到L的11分钟、0 m，速度=(0−100)÷[(11−7)×60]=−0.4167≈−0.42 m/s，因此选D。负号表示向家的方向。
 English: The return journey goes from K at 7 min and 100 m to L at 11 min and 0 m. Velocity = (0−100)/[(11−7)×60] = −0.4167 ≈ −0.42 m/s, giving D. The negative sign indicates motion towards home."
-F4 Chp 11,radio,TerengganuMPP32023_Q17,A,B,C,D,A,Terengganu MPP3 2023/Picture17.png,"中文：真空自由落体只受重力，物体具有相同重力加速度；空气中阻力会使实际下落加速度不同。A的“重力加速度不同”应理解为合力造成的下落加速度不同。
-English: Free fall in a vacuum involves gravity alone and the same gravitational acceleration; air resistance can change actual falling acceleration. A's phrase “different gravitational acceleration” should mean different net falling acceleration."
+F4 Chp 11,radio,TerengganuMPP32023_Q17,A,B,C,D,A,Terengganu MPP3 2023/Picture17.png,"中文：按本题确认答案选 A。非自由落体时，空气阻力可使物体的实际下落加速度不同。真空中的自由落体只受重力作用。表中「重力加速度不同」是原题措辞。
+English: A is the confirmed answer. In non-free fall, air resistance can make the objects’ actual downward accelerations differ. In a vacuum, free-falling objects are acted on by gravity alone. The phrase different accelerations due to gravity is the wording of the original table."
 F4 Chp 11,radio,TerengganuMPP32023_Q18,A,B,C,D,B,Terengganu MPP3 2023/Picture18.png,"中文：惯性天平利用振动特性测量质量，不依赖物体重量，适用于太空微重力环境。
 English: An inertial balance measures mass through oscillation rather than weight, making it suitable for microgravity in space."
 F4 Chp 11,radio,KedahTrial2023_Q19,A,B,C,D,B,Kedah Trial 2023/Picture19.png,"中文：位移时间图斜率表示速度；OP斜率50÷2=25 m/s且恒定，PQ为水平线、速度0，因此选B。
@@ -29,10 +29,10 @@ F4 Chp 11,radio,Perak2023_Q19,A,B,C,D,B,Perak 2023/Picture19.png,"中文：M车�
 English: Car M's displacement–time graph is horizontal from 12 to 16 seconds; its slope and velocity are zero, so the car is at rest."
 F4 Chp 11,radio,Perak2023_Q20,A,B,C,D,B,Perak 2023/Picture20.png,"中文：油轮质量很大，惯性也很大，倾向保持原来的运动状态，所以关掉引擎后仍继续前进。
 English: A tanker has a large mass and therefore large inertia, tending to maintain its motion even after the engine is switched off."
-F4 Chp 11,radio,SarawakSubisMiri2023_Q19,A,B,C,D,C,Sarawak Subis Miri 2023/Picture19.png,"中文：15秒时图线位于10 m/s的水平段，应选A。现有答案C为20 m/s，与图读数不符。
-English: At 15 seconds the graph is on the horizontal section at 10 m/s, giving A. Existing C, 20 m/s, disagrees with the graph."
-F4 Chp 11,radio,SarawakSubisMiri2023_Q20,A,B,C,D,D,Sarawak Subis Miri 2023/Picture20.png,"中文：真空中没有空气阻力，羽毛和硬币有相同重力加速度，同时落地，应选C。现有D说羽毛先落，不符合实验。
-English: Without air resistance in a vacuum, the feather and coin have the same gravitational acceleration and land together, giving C. Existing D wrongly says the feather lands first."
+F4 Chp 11,radio,SarawakSubisMiri2023_Q19,A,B,C,D,A,Sarawak Subis Miri 2023/Picture19.png,"中文：在速度—时间图上，从 15 s 向上读到水平线，对应速度 10 m/s。
+English: At 15 s, the horizontal segment of the velocity–time graph gives 10 m/s."
+F4 Chp 11,radio,SarawakSubisMiri2023_Q20,A,B,C,D,C,Sarawak Subis Miri 2023/Picture20.png,"中文：真空中没有空气阻力，两物体具有相同的重力加速度。从同一高度同时释放，就会同时落地。
+English: In a vacuum, both objects have the same gravitational acceleration. Released together from the same height, they reach the bottom at the same time."
 F4 Chp 11,radio,Selangor2023_Q19,A,B,C,D,C,Selangor 2023/Picture19.png,"中文：质量的国际单位制基本单位是千克kg；牛顿是力的单位。
 English: The SI base unit of mass is the kilogram, kg; the newton measures force."
 F4 Chp 11,radio,SelangorSet22023_Q19,A,B,C,D,B,Selangor Set 2 2023/Picture19.png,"中文：质量是物体所含物质的量，与位置改变无关；重量则是重力大小，因此选B。
@@ -51,8 +51,8 @@ F4 Chp 11,radio,PutrajayaSet22023_Q21,A,B,C,D,B,Putrajaya Set 2 2023/Picture21.p
 English: When the bus suddenly slows, the passenger's body tends to continue moving forward because of inertia and falls forward."
 F4 Chp 11,radio,PutrajayaSet22023_Q22,A,B,C,D,A,Putrajaya Set 2 2023/Picture22.png,"中文：20分钟=1200秒，加速度=(60−30)÷1200=0.025 m/s²，因此选A。
 English: Twenty minutes is 1200 seconds; acceleration = (60 − 30) ÷ 1200 = 0.025 m/s², giving A."
-F4 Chp 11,radio,SarawakSubisMiri2023_Q21,A,B,C,D,D,Sarawak Subis Miri 2023/Picture21.png,"中文：油轮质量大、惯性大，倾向维持原来运动，所以正确选项A；现有D势能不能解释持续运动。
-English: The tanker's large mass gives large inertia, so it tends to maintain motion, giving A; existing D, potential energy, does not explain this behaviour."
+F4 Chp 11,radio,SarawakSubisMiri2023_Q21,A,B,C,D,A,Sarawak Subis Miri 2023/Picture21.png,"中文：油轮质量大，惯性大。引擎关闭后，它仍倾向维持原来的运动状态。
+English: The tanker has a large mass and therefore large inertia. It tends to keep moving after its engine is switched off."
 F4 Chp 11,radio,SBP2023_Q22,A,B,C,D,B,SBP 2023/Picture22.png,"中文：速度时间图下的有符号面积等于位移，单位m/s×s=m，因此选B。
 English: The signed area under a velocity–time graph is displacement, with units m/s × s = m, giving B."
 F4 Chp 11,radio,Perlis2023_Q23,A,B,C,D,B,Perlis 2023/Picture23.png,"中文：加速度=(7−0)÷(2−0)=3.5 m/s²，等于速度时间图前两秒的斜率，因此选B。

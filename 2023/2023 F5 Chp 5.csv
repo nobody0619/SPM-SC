@@ -7,8 +7,8 @@ F5 Chp 5,radio,KedahTrial2023_Q31,A,B,C,D,C,Kedah Trial 2023/Picture31.png,"中�
 English: Alcohol burns with a blue flame and little soot, matching the observation."
 F5 Chp 5,radio,KedahTrial2023_Q32,A,B,C,D,D,Kedah Trial 2023/Picture32.png,"中文：按 SPM 课本选项比较，植物油如棕油是替代牛油等动物脂肪的选择，因此 D 为预期答案。
 English: Within the SPM textbook comparison, vegetable oil such as palm oil is the intended alternative to animal fats such as butter, so D is expected."
-F5 Chp 5,radio,KelantanTrial2023_Q31,A,B,C,D,C,Kelantan Trial 2023/Picture31.png,"中文：CnH2n 是烯烃通式，对应 A 的乙烯 Etena；C 的乙醇含氧，并非烃。现有答案纸记 C，与题目内容不符。
-English: CnH2n is the general formula of alkenes, matching ethene in A. Ethanol in C contains oxygen and is not a hydrocarbon; the original key C conflicts with the question."
+F5 Chp 5,radio,KelantanTrial2023_Q31,A,B,C,D,A,Kelantan Trial 2023/Picture31.png,"中文：乙烯属于烯烃，符合通式 CₙH₂ₙ。乙醇含氧，属于醇。
+English: Ethene is an alkene and follows the general formula CₙH₂ₙ. Ethanol contains oxygen and is an alcohol."
 F5 Chp 5,radio,KelantanTrial2023_Q32,A,B,C,D,A,Kelantan Trial 2023/Picture32.png,"中文：饱和脂肪摄入过多可促进动脉脂质沉积并缩小管腔，减少摄入有助改善风险。
 English: Excess saturated fat promotes fatty deposits that narrow arteries; reducing intake helps address this risk."
 F5 Chp 5,radio,MaahadJohor2023_Q31,A,B,C,D,C,Maahad Johor 2023/Picture31.png,"中文：所讨论的酒精在室温为液体；碳链越长，水溶性通常越低，故 II、IV。
@@ -23,8 +23,8 @@ F5 Chp 5,radio,Perak2023_Q31,A,B,C,D,B,Perak 2023/Picture31.png,"中文：石油
 English: Petroleum mainly contains hydrocarbons, which are organic carbon compounds; carbon dioxide is inorganic and diamond is elemental carbon."
 F5 Chp 5,radio,Perak2023_Q32,A,B,C,D,D,Perak 2023/Picture32.png,"中文：酵母在缺氧情况下发酵葡萄糖，生成乙醇及二氧化碳，所以X是乙醇。
 English: Yeast ferments glucose without oxygen, producing ethanol and carbon dioxide, so X is ethanol."
-F5 Chp 5,radio,SarawakSubisMiri2023_Q32,A,B,C,D,C,Sarawak Subis Miri 2023/Picture32.png,"中文：题干通式印成CnH₂n+n，存在笔误。若原意为CnH₂n，C丙烯与戊烯正确；若为CnH₂n+₂，则应选D丁烷与己烷，需核对原意。
-English: The printed formula CnH₂n+n is a typo. If CnH₂n is intended, C, propene and pentene, is correct; if CnH₂n+₂ is intended, D, butane and hexane, is correct. The intended formula needs checking."
+F5 Chp 5,radio,SarawakSubisMiri2023_Q32,A,B,C,D,D,Sarawak Subis Miri 2023/Picture32.png,"中文：题干通式有印刷错误。按烷烃的通式 CₙH₂ₙ₊₂，丁烷和己烷都是烷烃，因此选 D。
+English: The printed formula contains a typo. Using the alkane formula CₙH₂ₙ₊₂, both butane and hexane are alkanes, so D is correct."
 F5 Chp 5,radio,Selangor2023_Q31,A,B,C,D,C,Selangor 2023/Picture31.png,"中文：光合作用吸收空气中的二氧化碳并把碳固定到有机物中，因此可减少空气中过多二氧化碳。
 English: Photosynthesis absorbs atmospheric carbon dioxide and fixes its carbon into organic matter, removing excess carbon dioxide from the air."
 F5 Chp 5,radio,Selangor2023_Q32,A,B,C,D,A,Selangor 2023/Picture32.png,"中文：碳氢化合物的定义是只含碳与氢两种元素，因此选A。
@@ -39,8 +39,8 @@ F5 Chp 5,radio,TerengganuMPP32023_Q32,A,B,C,D,C,Terengganu MPP3 2023/Picture32.p
 English: In this textbook classification, the kernel, isirung, produces the higher-quality palm-kernel oil, giving C."
 F5 Chp 5,radio,NegeriSembilan2023_Q33,A,B,C,D,D,Negeri Sembilan 2023/Picture33.png,"中文：依本题课本分类，长期摄取高脂快餐会增加胆固醇相关问题及胆结石风险，因此选D。
 English: In the textbook context of this question, prolonged consumption of fatty fast food increases cholesterol-related problems and the risk of gallstones, giving D."
-F5 Chp 5,radio,NegeriSembilan2023_Q34,A,B,C,D,B,Negeri Sembilan 2023/Picture34.png,"中文：制皂需要碱与油脂发生皂化。答案纸选B苦瓜汁，题目意图把它归为碱性材料；但实际苦瓜汁的酸碱度及浓度不能保证可替代氢氧化钠。
-English: Soap-making requires an alkali to react with fat in saponification. The supplied answer selects B, treating bitter-gourd juice as alkaline; its actual pH and concentration do not guarantee that it can replace sodium hydroxide."
+F5 Chp 5,radio,NegeriSembilan2023_Q34,A,B,C,D,D,Negeri Sembilan 2023/Picture34.png,"中文：本题按确认答案选 D（柠檬汁）。题目选项有科学疑点，柠檬汁呈酸性，而图中的氢氧化钠提供皂化所需的碱。
+English: D (lemon juice) is the confirmed marking answer. The options are scientifically questionable because lemon juice is acidic, whereas the sodium hydroxide in the diagram supplies the alkali needed for saponification."
 F5 Chp 5,radio,PahangTrial2023_Q33,A,B,C,D,B,Pahang Trial 2023/Picture33.png,"中文：Y指向棕榈果中央的果仁isirung/kernel；外面的硬层才是内果皮或果壳。
 English: Y points to the central kernel of the oil-palm fruit; the hard layer around it is the endocarp or shell."
 F5 Chp 5,radio,Melaka2023_Q33,A,B,C,D,C,Melaka 2023/Picture33.png,"中文：发酵液蒸馏得到较高浓度乙醇，可作为某些药物的溶剂。
@@ -49,8 +49,8 @@ F5 Chp 5,radio,Melaka2023_Q34,A,B,C,D,D,Melaka 2023/Picture34.png,"中文：酥�
 English: Ghee is rich in saturated animal fat; the other listed oils are predominantly unsaturated vegetable oils."
 F5 Chp 5,radio,Perak2023_Q33,A,B,C,D,C,Perak 2023/Picture33.png,"中文：棕榈油是由甘油和脂肪酸组成的脂肪，通常以甘油三酯形式存在，因此选C。
 English: Palm oil is fat made from glycerol and fatty acids, mainly as triglycerides, giving C."
-F5 Chp 5,radio,Perak2023_Q34,A,B,C,D,A,Perak 2023/Picture34.png,"中文：K应为饱和脂肪，本组选项应选C椰子油；鱼油主要含不饱和脂肪。现有答案A与图中的分类不符，保留并注明待核对。
-English: K represents saturated fat, for which C, coconut oil, is the appropriate listed example; fish oil mainly contains unsaturated fats. Existing answer A conflicts with the diagram and is retained for review."
+F5 Chp 5,radio,Perak2023_Q34,A,B,C,D,A,Perak 2023/Picture34.png,"中文：本题按确认答案选 A（鱼油）。图中 K 通常应理解为饱和脂肪，鱼油富含不饱和脂肪酸，因此给定答案与图示分类存在疑点。
+English: A (fish oil) is the confirmed marking answer. In the diagram K would ordinarily represent saturated fats, while fish oil is rich in unsaturated fatty acids, so the marking and the diagram appear inconsistent."
 F5 Chp 5,radio,Perlis2023_Q33,A,B,C,D,C,Perlis 2023/Picture33.png,"中文：炸鸡含较多脂肪，长期过量摄取会增加动脉硬化、高血压和中风风险，因此选C。
 English: Fried chicken contains considerable fat; prolonged excessive intake increases the risks of arteriosclerosis, hypertension and stroke, giving C."
 F5 Chp 5,radio,Perlis2023_Q34,A,B,C,D,B,Perlis 2023/Picture34.png,"中文：顺序为灭菌Q→脱果S→消化R→榨取T→过滤P，所以选B。
@@ -59,14 +59,14 @@ F5 Chp 5,radio,PutrajayaSet12023_Q34,A,B,C,D,A,Putrajaya Set 1 2023/Picture34.pn
 English: Ethane, C₂H₆, has only carbon–carbon single bonds and is a saturated hydrocarbon; ethene has a double bond, while ethanol and ethanoic acid contain oxygen."
 F5 Chp 5,radio,PutrajayaSet22023_Q34,A,B,C,D,A,Putrajaya Set 2 2023/Picture34.png,"中文：蔗糖是含碳、氢、氧的有机化合物；金刚石是碳元素，二氧化碳为无机碳化合物。
 English: Sucrose is an organic compound containing carbon, hydrogen and oxygen; diamond is elemental carbon and carbon dioxide is inorganic."
-F5 Chp 5,radio,SarawakSubisMiri2023_Q33,A,B,C,D,B,Sarawak Subis Miri 2023/Picture33.png,"中文：醇的碳链越长，分子间吸引力通常越强、沸点越高，因此正确C。现有B说醇不溶于有机溶剂，不是正确的一般性质。
-English: As an alcohol's carbon chain grows, intermolecular attraction and boiling point generally increase, giving C. Existing B's statement that alcohol is insoluble in organic solvents is not generally correct."
-F5 Chp 5,radio,SarawakSubisMiri2023_Q34,A,B,C,D,C,Sarawak Subis Miri 2023/Picture34.png,"中文：动脉内脂肪沉积使管腔变窄，题目应选D减少脂肪摄入。现有C减少甜食不是本图最直接的选项。
-English: Fat deposits narrow the artery's lumen, so D, reducing fat intake, is the most direct listed response. Existing C, reducing sweets, is not the direct choice illustrated."
+F5 Chp 5,radio,SarawakSubisMiri2023_Q33,A,B,C,D,C,Sarawak Subis Miri 2023/Picture33.png,"中文：同系列醇的碳链越长，分子之间的作用力通常越强，沸点越高。
+English: As the carbon chain length increases in a homologous series of alcohols, intermolecular forces generally increase and the boiling point rises."
+F5 Chp 5,radio,SarawakSubisMiri2023_Q34,A,B,C,D,D,Sarawak Subis Miri 2023/Picture34.png,"中文：图中动脉的管腔因脂肪沉积变窄。减少脂肪摄入是选项中最直接针对这一问题的做法。
+English: The artery lumen is narrowed by fatty deposits. Reducing fat intake is the option that most directly addresses the problem shown."
 F5 Chp 5,radio,Selangor2023_Q33,A,B,C,D,D,Selangor 2023/Picture33.png,"中文：维生素E和胡萝卜素具有抗氧化作用，能减慢氧化过程，帮助保护细胞。
 English: Vitamin E and carotene have antioxidant effects, slowing oxidation and helping protect cells."
-F5 Chp 5,radio,SelangorSet22023_Q33,A,B,C,D,D,Selangor Set 2 2023/Picture33.png,"中文：Q括号明确标示肥皂的碳氢尾，它是疏水部分，溶于油脂并帮助除去油污，因此应选A。现有答案D“溶于石灰水”不符合该部分的功能，保留原答案并注明疑点。
-English: Q clearly brackets the hydrocarbon tail of soap. This hydrophobic part dissolves in grease and helps remove oily dirt, giving A. Existing D, dissolving in limewater, does not describe its function; the original answer is retained with this discrepancy noted."
+F5 Chp 5,radio,SelangorSet22023_Q33,A,B,C,D,A,Selangor Set 2 2023/Picture33.png,"中文：Q 标出肥皂分子的疏水碳氢尾部。它与油脂混合，有助把油污从表面移除。
+English: Q labels the hydrophobic hydrocarbon tail of the soap molecule. It interacts with grease and helps remove it from the surface."
 F5 Chp 5,radio,SBP2023_Q33,A,B,C,D,D,SBP 2023/Picture33.png,"中文：白垩主要为碳酸钙CaCO₃，是无机碳化合物；燃料和食用油主要属于有机物。
 English: Chalk is mainly calcium carbonate, CaCO₃, an inorganic carbon compound; fuels and cooking oils are mainly organic."
 F5 Chp 5,radio,SBP2023_Q34,A,B,C,D,A,SBP 2023/Picture34.png,"中文：乙醇易燃，不应直接用火焰加热；水浴提供较安全的间接加热，因此选A。
@@ -75,5 +75,5 @@ F5 Chp 5,radio,PutrajayaSet12023_Q35,A,B,C,D,B,Putrajaya Set 1 2023/Picture35.pn
 English: Q contains less than half saturated fat, indicating substantial unsaturated fat with carbon–carbon double bonds, giving B."
 F5 Chp 5,radio,PutrajayaSet22023_Q35,A,B,C,D,C,Putrajaya Set 2 2023/Picture35.png,"中文：Z为亲水性的离子头，溶于水；Y为疏水碳氢尾，进入油脂，所以C正确。
 English: Z is the hydrophilic ionic head that interacts with water; Y is the hydrophobic hydrocarbon tail that enters grease, so C is correct."
-F5 Chp 5,radio,SarawakSubisMiri2023_Q35,A,B,C,D,A,Sarawak Subis Miri 2023/Picture35.png,"中文：正确清洁顺序为刷洗M→亲水头入水及疏水尾入油P→包围污垢O→随水离开N，应选C。现有A把污垢离开放在包围之前，顺序不合理。
-English: The sequence is scrubbing M → head in water and tail in grease P → surrounding dirt O → removal N, giving C. Existing A places removal before surrounding the dirt."
+F5 Chp 5,radio,SarawakSubisMiri2023_Q35,A,B,C,D,C,Sarawak Subis Miri 2023/Picture35.png,"中文：按题中步骤，M 刷洗衣物，O 肥皂分子开始包围污垢，P 亲水端与水作用、疏水端与污垢作用，N 肥皂和污垢离开衣物。顺序是 M → O → P → N。
+English: The sequence in the table is M (scrub with soap), O (soap molecules begin to surround the dirt), P (the hydrophilic ends interact with water and the hydrophobic ends with dirt), then N (soap and dirt leave the fabric)."
